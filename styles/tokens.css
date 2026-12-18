@@ -1,0 +1,88 @@
+:root {
+  --font-sans: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+
+  /* Light mode: pure white cards on soft lavender-tinted canvas */
+  --bg-app: #FAF8FC;
+  --bg-card: #FFFFFF;
+  --bg-subtle: #F3EFF9;
+  --bg-subtle-rose: #FDF2F6;
+  --bg-input: #F6F3FA;
+  --bg-nav: rgba(255, 255, 255, 0.92);
+  --bg-overlay: rgba(24, 18, 34, 0.38);
+
+  --text-primary: #211B2B;
+  --text-secondary: #6B617A;
+  --text-muted: #9A8FA8;
+  --text-on-accent: #FFFFFF;
+
+  --accent: #8B6CE8;
+  --accent-hover: #7958DC;
+  --accent-soft: #EFE9FC;
+  --accent-soft-text: #6B4BC7;
+
+  --rose: #D988A1;
+  --rose-soft: #FCEEF3;
+  --rose-soft-text: #B45B78;
+
+  --income: #3D9B74;
+  --income-soft: #E9F7F1;
+  --expense: #C96584;
+  --expense-soft: #FDF0F4;
+  --warning: #D48A3B;
+  --warning-soft: #FEF4E8;
+  --danger: #D1536F;
+  --danger-soft: #FDEDF1;
+
+  --border: rgba(139, 108, 232, 0.12);
+  --border-strong: rgba(139, 108, 232, 0.24);
+  --shadow-card: 0 6px 24px -6px rgba(68, 45, 110, 0.07), 0 1px 3px rgba(68, 45, 110, 0.04);
+  --shadow-fab: 0 10px 24px -4px rgba(139, 108, 232, 0.45);
+  --shadow-sheet: 0 -10px 40px rgba(24, 18, 34, 0.14);
+
+  --radius-card: 24px;
+  --radius-md: 18px;
+  --radius-sm: 12px;
+  --radius-pill: 9999px;
+
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+html[data-theme="dark"] {
+  --bg-app: #141118;
+  --bg-card: #1E1A24;
+  --bg-subtle: #272130;
+  --bg-subtle-rose: #2B1F27;
+  --bg-input: #26202F;
+  --bg-nav: rgba(30, 26, 36, 0.92);
+  --bg-overlay: rgba(8, 6, 12, 0.65);
+
+  --text-primary: #F5F1FA;
+  --text-secondary: #B4A9C4;
+  --text-muted: #847896;
+  --text-on-accent: #181224;
+
+  --accent: #B89EFF;
+  --accent-hover: #C8B3FF;
+  --accent-soft: rgba(184, 158, 255, 0.16);
+  --accent-soft-text: #D2C2FF;
+
+  --rose: #E8A5BC;
+  --rose-soft: rgba(232, 165, 188, 0.16);
+  --rose-soft-text: #F2BBD0;
+
+  --income: #66C79C;
+  --income-soft: rgba(102, 199, 156, 0.15);
+  --expense: #EE88A8;
+  --expense-soft: rgba(238, 136, 168, 0.15);
+  --warning: #F0AD5E;
+  --warning-soft: rgba(240, 173, 94, 0.16);
+  --danger: #F07A94;
+  --danger-soft: rgba(240, 122, 148, 0.16);
+
+  --border: rgba(184, 158, 255, 0.12);
+  --border-strong: rgba(184, 158, 255, 0.25);
+  --shadow-card: 0 8px 26px -6px rgba(0, 0, 0, 0.45);
+  --shadow-fab: 0 10px 26px -4px rgba(184, 158, 255, 0.35);
+  --shadow-sheet: 0 -12px 42px rgba(0, 0, 0, 0.55);
+}

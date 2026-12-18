@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="chancho-bg" cx="50%" cy="48%" r="58%">
+      <stop offset="0%" stop-color="#41305F"/>
+      <stop offset="52%" stop-color="#251E31"/>
+      <stop offset="100%" stop-color="#191422"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#chancho-bg)"/>
+  <!-- Hovering rose-gold coin with $ -->
+  <circle cx="260" cy="126" r="50" fill="none" stroke="#E8A5BC" stroke-width="12"/>
+  <path d="M 260 93 V 159" fill="none" stroke="#E8A5BC" stroke-width="9" stroke-linecap="round"/>
+  <path d="M 276 109 C 276 99 245 98 245 111 C 245 123 277 124 277 139 C 277 151 244 151 244 140" fill="none" stroke="#E8A5BC" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Rose-gold coin slot -->
+  <path d="M 226 232 Q 260 223 294 232" fill="none" stroke="#E8A5BC" stroke-width="13" stroke-linecap="round"/>
+  <!-- Lavender-white monoline piggy silhouette -->
+  <path d="M 170 224 L 166 184 Q 186 184 208 204 C 245 190 296 193 328 216 C 356 236 364 274 358 308 C 353 334 338 352 326 362 L 326 382 Q 309 388 292 382 L 292 364 Q 254 370 216 364 L 216 382 Q 198 388 184 382 L 184 360 C 166 346 156 332 152 320 L 132 318 Q 124 316 124 304 L 124 282 Q 124 270 132 268 L 146 264 C 152 246 160 234 170 224 Z" fill="none" stroke="#F5F1FA" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Curly tail -->
+  <path d="M 358 296 C 378 298 394 286 392 272 C 390 262 377 264 378 275 C 379 285 392 287 398 276" fill="none" stroke="#F5F1FA" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

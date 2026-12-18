@@ -1,0 +1,26 @@
+{
+  "name": "Chancho",
+  "short_name": "Chancho",
+  "description": "Control minimalista de efectivo y tarjeta de crédito en RD$ y US$.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FAF8FC",
+  "theme_color": "#8B6CE8",
+  "lang": "es-DO",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Chancho</title>
+    <meta name="description" content="Control minimalista de efectivo y tarjeta de crédito en RD$ y US$." />
+    <meta name="theme-color" content="#8B6CE8" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#141118" media="(prefers-color-scheme: dark)" />
+
+    <!-- PWA / iOS Home Screen -->
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Chancho" />
+
+    <link rel="stylesheet" href="./styles/tokens.css" />
+    <link rel="stylesheet" href="./styles/app.css" />
+  </head>
+  <body>
+    <div id="app" class="app-root">
+      <div class="boot-loader" aria-label="Cargando Chancho">
+        <div class="boot-badge"><img src="./icons/icon.svg" alt="Chancho" width="68" height="68" /></div>
+        <p class="boot-text">Cargando Chancho…</p>
+      </div>
+    </div>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
